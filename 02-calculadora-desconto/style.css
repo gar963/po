@@ -108,6 +108,18 @@ button:hover {
   align-items: center;
   justify-content: center;
 }
+.resultado.desconto1 {
+border: 2px solid #14532d;
+box-shadow: 0 0 16px #14532d;
+}
+.resultado.desconto2 {
+  border: 2px solid #db7133;
+  box-shadow: 0 0 16px #db7133;
+  }
+  .resultado.desconto3 {
+    border: 2px solid #e21414;
+    box-shadow: 0 0 16px #e21414;
+    }
 
 footer {
   display: flex;
